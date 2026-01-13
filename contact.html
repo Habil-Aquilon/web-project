@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="dark.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar-menu">
+            <nav class="page-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="projects.html" class="nav-link">Проекты</a>
+                <a href="journey.html" class="nav-link">Путь обучения</a>
+                <a href="skills.html" class="nav-link">Навыки</a>
+                <a href="about.html" class="nav-link">Обо мне</a>
+                <a href="contact.html" class="nav-link active">Контакты</a>
+                <button id="themeToggle" class="theme-btn">Светлая тема</button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h1 class="page-title">Связаться со мной</h1>
+            
+            <div class="contact-container">
+
+                <div class="contact-section">
+                    <h2>Форма обратной связи</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Электронная почта *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="requestType">Тип запроса *</label>
+                            <select id="requestType" name="requestType" required>
+                                <option value="">Выберите тип запроса</option>
+                                <option value="internship">Стажировка</option>
+                                <option value="collaboration">Сотрудничество</option>
+                                <option value="project">Проект</option>
+                                <option value="question">Вопрос</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Отправить сообщение</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+                
+                <div class="contact-section">
+                    <h2>Прямые контакты</h2>
+                    <div class="direct-contacts">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Электронная почта</h3>
+                                <p>1132232371@rudn.ru</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h3>GitHub</h3>
+                                <p>github.com/Habil-Aquilon</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fab fa-vk"></i>
+                            <div>
+                                <h3>ВКонтакте</h3>
+                                <p>vk.com/habil_owl</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <div>
+                                <h3>Telegram</h3>
+                                <p>@RenataNesterova</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Давайте работать вместе -->
+                <div class="contact-section">
+                    <h2>Давайте работать вместе!</h2>
+                    <div class="collaboration-content">
+                        <div class="collab-item">
+                            <h3><i class="fas fa-user-graduate"></i> Доступность для стажировки</h3>
+                            <p>Ищу интересную стажировку в области фронтенд-разработки. Готова посвящать 20-30 часов в неделю. Особенно интересны проекты на стыке технологий и искусства/гуманитарных наук.</p>
+                            <p><strong>Доступна:</strong> с сентября 2024 года</p>
+                        </div>
+                        
+                        <div class="collab-item">
+                            <h3><i class="fas fa-hands-helping"></i> Интерес к сотрудничеству</h3>
+                            <p>Открыта для совместных проектов, особенно если они связаны с:</p>
+                            <ul>
+                                <li>Образовательными платформами</li>
+                                <li>Культурными инициативами</li>
+                                <li>Литературными и художественными проектами</li>
+                                <li>Инновационными стартапами</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="collab-item">
+                            <h3><i class="fas fa-network-wired"></i> Приглашение к нетворкингу</h3>
+                            <p>Всегда рада познакомиться с интересными людьми из сферы веб-разработки, дизайна и цифровых гуманитарных наук. Готова обмениваться опытом, идеями и вдохновением.</p>
+                            <p>Не стесняйтесь написать, даже если у вас нет конкретного предложения — иногда лучшие проекты рождаются из простых разговоров.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Нестерова Рената. Все права защищены законами РУДН и уставом Гильдии Искателей Приключений.</p>
+            <div class="footer-links">
+                <a href="index.html">Главная</a> | 
+                <a href="projects.html">Проекты</a> | 
+                <a href="journey.html">Путь обучения</a> | 
+                <a href="skills.html">Навыки</a> | 
+                <a href="about.html">Обо мне</a> | 
+                <a href="contact.html">Контакты</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://github.com/Habil-Aquilon"><i class="fab fa-github"></i></a>
+                <a href="https://vk.com/habil_owl"><i class="fab fa-vk"></i></a>
+                <a href="https://t.me/RenataNesterova"><i class="fab fa-telegram"></i></a>
+
+            </div>
+            <button id="backToTop" class="back-top-btn">Наверх ↑</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
